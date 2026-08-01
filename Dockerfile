@@ -10,9 +10,6 @@ WORKDIR /var/www/html
 
 COPY . .
 
-RUN composer create-project symfony/skeleton:"7.*" .
-RUN composer require webapp
-
 RUN composer install
 
 CMD ["php", "-S", "0.0.0.0:8000", "-t", "public"]
