@@ -27,7 +27,7 @@ services:
     depends_on:
       - postgres
     environment:
-      DATABASE_URL: postgres://${DB_USER}:${DB_PASSWORD}@postgres:5432/${DB_NAME}
+      DATABASE_URL: postgresql://${DB_USER}:${DB_PASSWORD}@postgres:5432/${DB_NAME}?serverVersion=${POSTGRES_VERSION}&charset=utf8
     networks:
       - database
 
