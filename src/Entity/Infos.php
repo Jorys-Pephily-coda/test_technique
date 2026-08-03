@@ -13,16 +13,16 @@ class Infos
     #[ORM\Column]
     private ?int $id = null;
 
-    #[ORM\Column(length: 255)]
+    #[ORM\Column(length: 255, nullable: true)]
     private ?string $rank = null;
 
-    #[ORM\Column(length: 255)]
+    #[ORM\Column(length: 255, nullable: true)]
     private ?string $victoire = null;
 
-    #[ORM\Column(length: 255)]
+    #[ORM\Column(length: 255, nullable: true)]
     private ?string $defaite = null;
 
-    #[ORM\OneToOne(inversedBy: 'infos', cascade: ['persist', 'remove'])]
+    #[ORM\OneToOne(inversedBy: 'infos', cascade: ['persist'])]
     #[ORM\JoinColumn(nullable: false)]
     private ?User $user = null;
 

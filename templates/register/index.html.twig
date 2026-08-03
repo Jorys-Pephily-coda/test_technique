@@ -1,0 +1,23 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Se connecter{% endblock %}
+
+{% block body %}
+
+<style>
+    .bottom-nav-bar {
+        display: none !important;
+    }
+</style>
+
+<section class="container mx-auto">
+
+    <h1 class="text-center">Inscription</h1>
+    <div class="row mx-auto mb-2">
+        <div class="col-md-6 mx-auto">
+            {{ form(registerform) }}
+        </div>
+    </div>
+
+</section>
+{% endblock %}
